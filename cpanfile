@@ -1,4 +1,5 @@
 requires 'Amon2', '6.00';
+requires 'Amon2::Plugin::Web::CSRFDefender';
 requires 'Data::Validator';
 requires 'DBD::SQLite', '1.33';
 requires 'DBD::mysql';
